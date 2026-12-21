@@ -1,0 +1,288 @@
+{
+  "content": [
+    {
+      "id": "84bc058",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(64px, 7vw, 120px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "28px",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-rod",
+        "html_tag": "footer",
+        "background_background": "classic",
+        "background_color": "#1B1B1C"
+      },
+      "elements": [
+        {
+          "id": "e6ac570",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-rod__grade"
+          },
+          "elements": [
+            {
+              "id": "f136aea",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "d42a2b9",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Advocacia empresarial. Estratégia jurídica. Segurança para decisões.",
+                    "header_size": "p",
+                    "title_color": "#F1F1EE",
+                    "_css_classes": "dnr-rod__frase",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.4vw, 40px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.15,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3713573",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Office Plaza Business Center<br>Rua Vicente Linhares, 500, Aldeota<br>Fortaleza/CE, CEP 60135-270</p>",
+                    "text_color": "#A9A9A4",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3d94cb7",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><a href=\"tel:+558532577977\">(85) 3257.7977</a> &nbsp; <a href=\"https://www.instagram.com/dnr_advogados/\" target=\"_blank\" rel=\"noopener\">@dnr_advogados</a></p>",
+                    "text_color": "#F1F1EE",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "b57df31",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "_element_id": "links-uteis"
+              },
+              "elements": [
+                {
+                  "id": "acce53a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Links úteis",
+                    "header_size": "h2",
+                    "title_color": "#C9A24A",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "24px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "855d75d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<ul><li><a href=\"https://www4.planalto.gov.br/legislacao\" target=\"_blank\" rel=\"noopener\">Legislação federal (Planalto)</a></li><li><a href=\"https://portal.stf.jus.br/\" target=\"_blank\" rel=\"noopener\">Supremo Tribunal Federal</a></li><li><a href=\"https://www.stj.jus.br/\" target=\"_blank\" rel=\"noopener\">Superior Tribunal de Justiça</a></li><li><a href=\"https://www.trf5.jus.br/\" target=\"_blank\" rel=\"noopener\">TRF da 5ª Região</a></li><li><a href=\"https://www.jfce.jus.br/\" target=\"_blank\" rel=\"noopener\">Justiça Federal no Ceará</a></li><li><a href=\"https://www.tjce.jus.br/\" target=\"_blank\" rel=\"noopener\">Tribunal de Justiça do Ceará</a></li><li><a href=\"https://oabce.org.br/\" target=\"_blank\" rel=\"noopener\">OAB Ceará</a></li><li><a href=\"https://www.gov.br/receitafederal/pt-br\" target=\"_blank\" rel=\"noopener\">Receita Federal</a></li><li><a href=\"https://www.sefaz.ce.gov.br/\" target=\"_blank\" rel=\"noopener\">Sefaz Ceará</a></li><li><a href=\"https://www.sefin.fortaleza.ce.gov.br/\" target=\"_blank\" rel=\"noopener\">Sefin Fortaleza</a></li><li><a href=\"https://www.crc-ce.org.br/\" target=\"_blank\" rel=\"noopener\">CRC Ceará</a></li></ul>",
+                    "text_color": "#A9A9A4",
+                    "_css_classes": "dnr-rod__links",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "16px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d14e5b8",
+          "elType": "widget",
+          "widgetType": "image",
+          "isInner": false,
+          "settings": {
+            "image": {
+              "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/logo-dnr-claro.webp",
+              "id": "",
+              "alt": "DNR Sociedade de Advogados",
+              "source": "library"
+            },
+            "image_size": "full",
+            "_css_classes": "dnr-rod__marca"
+          },
+          "elements": []
+        },
+        {
+          "id": "379860a",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>© 2026 DNR Sociedade de Advogados. Todos os direitos reservados.</p>",
+            "text_color": "#A9A9A4",
+            "_css_classes": "",
+            "typography_typography": "custom",
+            "typography_font_family": "Schibsted Grotesk",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "15px",
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.6,
+              "sizes": []
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | rodape",
+  "type": "container"
+}

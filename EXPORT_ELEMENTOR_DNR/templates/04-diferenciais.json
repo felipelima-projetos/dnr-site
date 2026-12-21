@@ -1,0 +1,732 @@
+{
+  "content": [
+    {
+      "id": "1af3b8d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-df",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE"
+      },
+      "elements": [
+        {
+          "id": "932afa9",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "O que sustenta a confiança",
+            "header_size": "h2",
+            "title_color": "#1B1B1C",
+            "_css_classes": "mv-linhas",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(38px, 5vw, 84px)",
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.02,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.025,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "78d31f1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-df__lista"
+          },
+          "elements": [
+            {
+              "id": "0ef58a7",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "53bbe82",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Experiência acumulada",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3987abc",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Mais de três décadas dedicadas ao atendimento de empresas e empresários.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "2323397",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "0fe445f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Conhecimento técnico",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "41e0cdc",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Formação em Direito, Contabilidade e Tributação reunida na mesma equipe.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "41bb2e1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "2753073",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Atendimento personalizado",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e062f24",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Contato próximo, presencial ou por videoconferência, com privacidade.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "3f15e82",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "15dfdfb",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Visão empresarial",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e2e0b8d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Antes da solução jurídica, a compreensão do negócio e do que está em jogo.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "457aed4",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "014814c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Relações duradouras",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0c8702d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Muitos clientes permanecem com o escritório há décadas.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "92f514f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "8910786",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Alcance nacional",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "a2c989d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Rede de correspondentes e parceiros em todo o território brasileiro.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "69391fc",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-br",
+            "background_background": "classic",
+            "background_color": "#C9A24A"
+          },
+          "elements": [
+            {
+              "id": "6f2228f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-br__numero"
+              },
+              "elements": [
+                {
+                  "id": "62cc17d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "16",
+                    "header_size": "div",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(112px, 15vw, 270px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.86,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.06,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6587aeb",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>das 27 unidades da Federação</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "18px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "49410bc",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"dnr-ufs\" aria-hidden=\"true\"><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>",
+                "_css_classes": "dnr-br__barras"
+              },
+              "elements": []
+            },
+            {
+              "id": "f1de2f4",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Atuação judicial nas cinco regiões do país, com atividades consultivas em outros dois estados. Dado do escritório, dezembro de 2026.</p>",
+                "text_color": "#1B1B1C",
+                "_css_classes": "dnr-br__nota",
+                "typography_typography": "custom",
+                "typography_font_family": "Schibsted Grotesk",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "16px",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | diferenciais",
+  "type": "container"
+}

@@ -1,0 +1,29 @@
+.ct { padding-block: var(--secao) clamp(56px, 6vw, 96px); background: var(--nogueira); color: var(--papel); }
+.ct__grade { display: grid; grid-template-columns: 6fr 5fr; gap: 72px clamp(40px, 8vw, 144px); }
+.ct__titulo { font-size: clamp(48px, 7.4vw, 132px); font-weight: 300; line-height: 0.95; letter-spacing: -0.04em; }
+.ct__lado { display: flex; flex-direction: column; justify-content: space-between; gap: 56px; }
+.ct__canais li { display: grid; grid-template-columns: 120px 1fr; gap: 4px 20px; align-items: baseline; padding-block: 12px; }
+.ct__canais span { color: var(--ouro); }
+.ct__canais a { display: inline-flex; align-items: center; gap: 10px; width: fit-content; min-height: 44px; font: 400 clamp(26px, 2.3vw, 38px)/1.1 var(--titulos); }
+
+.form { display: grid; gap: 32px; align-content: end; }
+.form__campo { display: grid; gap: 6px; }
+.form__campo label { font-weight: 500; }
+.form__campo input, .form__campo textarea { width: 100%; padding: 12px 0; background: none; border: 0; border-bottom: 1px solid var(--ouro); border-radius: 0; font: 400 22px/1.4 var(--titulos); resize: vertical; transition: border-color 0.3s; }
+.form__campo :is(input, textarea):focus { outline: 0; border-color: var(--ouro); box-shadow: 0 2px 0 var(--ouro); }
+.form__campo [aria-invalid="true"] { border-color: #f0a58c; }
+.form__campo small { font-size: 15px; color: #f5b8a3; }
+.form__aviso { max-width: 54ch; font-size: 15px; color: #c9bab0; }
+.form__isca { position: absolute; left: -9999px; }
+.form .botao { justify-self: start; }
+.form__retorno a { text-decoration: underline; text-underline-offset: 4px; }
+.form__retorno:empty { display: none; }
+
+.mapa { margin-top: clamp(56px, 6vw, 96px); padding-top: 20px; border-top: 1px solid var(--fio-claro); }
+.mapa__acoes { display: flex; flex-wrap: wrap; gap: 8px 40px; }
+.mapa iframe { width: 100%; height: min(60vh, 520px); margin-top: 24px; border: 0; filter: grayscale(1) contrast(0.95); }
+@media (max-width: 900px) {
+  .ct__grade { grid-template-columns: 1fr; }
+  .form .botao { justify-self: stretch; text-align: center; }
+}
+@media (max-width: 480px) { .ct__canais li { grid-template-columns: 1fr; } }

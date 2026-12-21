@@ -1,0 +1,288 @@
+{
+  "content": [
+    {
+      "id": "1dcfaad",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "isLinked": false
+        },
+        "css_classes": "dnr-ab",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE",
+        "_element_id": "escritorio"
+      },
+      "elements": [
+        {
+          "id": "72697db",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-ab__palco"
+          },
+          "elements": [
+            {
+              "id": "9f450fb",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ab__moldura"
+              },
+              "elements": [
+                {
+                  "id": "abbf2a8",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/fachada-curva.webp",
+                      "id": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-ab__fachada"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3093e0e",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/dnr-recepcao.webp",
+                      "id": "",
+                      "alt": "Recepção da DNR em Fortaleza: logotipo em metal sobre painel de madeira",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-ab__dentro"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ad676c0",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ab__copia"
+              },
+              "elements": [
+                {
+                  "id": "0360f38",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Direito para<br>quem decide.",
+                    "header_size": "h1",
+                    "title_color": "#F1F1EE",
+                    "_css_classes": "dnr-ab__titulo",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(54px, 11.6vw, 232px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.9,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.045,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "4639051",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Advocacia empresarial e tributária em Fortaleza, com atuação em todo o país. Estratégia jurídica e segurança para decisões.</p>",
+                    "text_color": "#F1F1EE",
+                    "_css_classes": "dnr-ab__sub",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "94a11ce",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ab__escritorio"
+              },
+              "elements": [
+                {
+                  "id": "efbe2c1",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Três décadas ao lado de empresas e empresários.",
+                    "header_size": "h2",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(31px, 5.2vw, 96px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.03,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1c81a51",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>A DNR nasceu da consultoria empresarial. Por isso, antes de responder à pergunta jurídica, procura entender o negócio que está por trás dela.</p><p>Com sede em Fortaleza, o escritório reúne uma carteira diversificada de clientes, de diferentes segmentos e estados. Muitos permanecem conosco há décadas.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | abertura",
+  "type": "container"
+}

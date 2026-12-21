@@ -1,0 +1,65 @@
+.ab {
+  position: relative;
+  height: 340vh;
+  --t: 14vh; --r: var(--margem); --b: 8vh; --l: 58vw;
+}
+.ab__ancora { position: absolute; top: 235vh; }
+.ab__palco { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.ab__moldura {
+  --p: 0;
+  position: absolute; inset: 0;
+  clip-path: inset(calc(var(--t) * var(--p)) calc(var(--r) * var(--p)) calc(var(--b) * var(--p)) calc(var(--l) * var(--p)));
+}
+.ab__fachada, .ab__veu { position: absolute; inset: 0; background: var(--grafite); }
+.ab__moldura { background: var(--ouro); }
+.ab__fachada { overflow: hidden; isolation: isolate; }
+/* Luz dourada sobre a fachada: multiplica, então só os claros da foto ganham cor. */
+.ab__fachada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, #fff 22%, #e6c673 58%, var(--ouro)); mix-blend-mode: multiply; }
+.ab__veu { background: linear-gradient(to top, rgb(12 12 13 / 0.82), rgb(12 12 13 / 0.12) 58%, rgb(12 12 13 / 0.2) 80%, rgb(12 12 13 / 0.72)); }
+.ab__dentro { position: absolute; inset: var(--t) var(--r) var(--b) var(--l); overflow: hidden; background: var(--ouro); clip-path: inset(100% 0 0 0); }
+.ab__dentro img { object-position: 40% 30%; }
+
+.ab__copia { position: absolute; inset: auto 0 clamp(32px, 6vh, 72px); display: flex; align-items: flex-end; justify-content: space-between; gap: 32px 6vw; color: var(--papel); }
+.ab__titulo { font-size: clamp(60px, min(11.6vw, 23vh), 232px); font-weight: 300; line-height: 0.88; letter-spacing: -0.045em; }
+.ab__linha { display: block; overflow: hidden; padding: 0.08em 0.06em 0.12em 0; margin: -0.08em 0 -0.12em; white-space: nowrap; }
+.ab__linha > span { display: block; animation: sobe 1.5s 0.15s var(--saida) both; }
+.ab__linha + .ab__linha > span { animation-delay: 0.27s; }
+.ab__sub { max-width: 330px; padding-bottom: 0.8em; animation: surge 1.2s 0.8s var(--saida) both; }
+.ab__fachada { animation: abre 1.9s var(--saida) both; }
+@keyframes sobe { from { transform: translateY(115%); } }
+@keyframes surge { from { opacity: 0; transform: translateY(18px); } }
+@keyframes abre { from { clip-path: inset(18% 0 18% 0); } to { clip-path: inset(0); } }
+
+.ab__escritorio { position: absolute; left: var(--margem); width: calc(var(--l) - var(--margem) - 7vw); top: 14vh; bottom: 8vh; display: flex; flex-direction: column; justify-content: flex-end; }
+.ab__escritorio h2 { font-size: clamp(40px, 5.2vw, 96px); line-height: 0.98; letter-spacing: -0.03em; margin-bottom: auto; }
+.ab__escritorio p { max-width: 46ch; margin-top: 20px; }
+@media (max-width: 1100px) and (min-width: 901px) { .ab { --l: 60vw; } }
+
+@media (max-width: 900px) {
+  .ab { height: 300vh; --t: 76px; --l: var(--margem); --b: 57svh; }
+  .ab__ancora { top: 200vh; }
+  .ab__copia { flex-direction: column; align-items: flex-start; }
+  .ab__titulo { font-size: clamp(54px, 17.4vw, 132px); }
+  .ab__sub { padding: 0; }
+  .ab__fachada img { object-position: 62% 50%; }
+  .ab__dentro img { object-position: 30% 22%; }
+  .ab__escritorio { width: auto; right: var(--margem); top: calc(43svh + 24px); bottom: 20px; justify-content: flex-start; }
+  .ab__escritorio h2 { font-size: clamp(31px, min(8.6vw, 4.9svh), 60px); margin-bottom: 4px; }
+  .ab__escritorio p { font-size: clamp(15px, 2.1svh, 18px); line-height: 1.5; margin-top: 12px; }
+}
+
+/* Sem movimento: a mesma história em dois blocos parados. */
+@media (prefers-reduced-motion: reduce) {
+  .ab, .ab__palco { display: flow-root; height: auto; position: relative; overflow: visible; }
+  .ab__ancora { top: 100svh; }
+  .ab__moldura { position: static; clip-path: none; background: none; }
+  .ab__fachada, .ab__veu { height: 100svh; bottom: auto; }
+  .ab__copia { top: 0; bottom: auto; height: 100svh; padding-bottom: 48px; }
+  .ab__dentro { position: absolute; inset: calc(100svh + 96px) var(--r) auto var(--l); height: 70svh; clip-path: none; }
+  .ab__escritorio { position: relative; inset: auto; margin: calc(100svh + 96px) 0 0 var(--margem); min-height: 70svh; }
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 900px) {
+  .ab__dentro { height: 60svh; }
+  .ab__escritorio { margin: calc(160svh + 130px) var(--margem) 0; min-height: 0; }
+  .ab__copia { justify-content: flex-end; }
+}

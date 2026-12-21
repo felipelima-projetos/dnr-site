@@ -1,0 +1,783 @@
+{
+  "content": [
+    {
+      "id": "fc522d8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-at",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#1B1B1C",
+        "_element_id": "atuacao"
+      },
+      "elements": [
+        {
+          "id": "52b6da1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Onde a decisão empresarial encontra o Direito",
+            "header_size": "h2",
+            "title_color": "#F1F1EE",
+            "_css_classes": "dnr-at__titulo mv-linhas",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(42px, 7vw, 124px)",
+              "sizes": []
+            },
+            "typography_font_weight": "300",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 0.98,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.035,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "78d480a",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-at__cena"
+          },
+          "elements": [
+            {
+              "id": "9e35c47",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-at__palco"
+              },
+              "elements": [
+                {
+                  "id": "dab53e3",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/escada-luz.webp",
+                      "id": "",
+                      "alt": "Escada de concreto com luz indireta na lateral",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-at__camada"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e0eeaf1",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/torres-ambar.webp",
+                      "id": "",
+                      "alt": "Fachadas de vidro âmbar vistas de baixo para cima",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-at__camada"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "fe25431",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/sala-reuniao.webp",
+                      "id": "",
+                      "alt": "Mesa de reunião longa diante de janelas amplas",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-at__camada"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "49bf690",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-at__caps"
+              },
+              "elements": [
+                {
+                  "id": "607de3f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-at__cap",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "5a67a0a",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/escada-luz.webp",
+                          "id": "",
+                          "alt": "Escada de concreto com luz indireta na lateral",
+                          "source": "library"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "dnr-at__figura"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a50c699",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "1",
+                        "header_size": "div",
+                        "title_color": "#C9A24A",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(88px, 9vw, 164px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 0.8,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.05,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0816d1d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Direito Tributário",
+                        "header_size": "h3",
+                        "title_color": "#F1F1EE",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(38px, 4.4vw, 76px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.03,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "de4958b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>É a área em que a DNR atua em maior escala, da consultoria à defesa, nas esferas municipal, estadual e federal.</p>",
+                        "text_color": "#D2D2CD",
+                        "_css_classes": "dnr-at__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(18px, 1.3vw, 21px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e55df33",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<ul><li><strong>Gestão de passivos tributários</strong><span>Administração de grandes passivos, com parcerias consolidadas em todo o território nacional.</span></li><li><strong>Planejamento tributário</strong><span>Estudo da carga e da estrutura da empresa antes que a obrigação vire urgência.</span></li><li><strong>Contencioso administrativo e judicial</strong><span>Defesa em autos de infração e representação do contribuinte nas duas vias.</span></li></ul>",
+                        "text_color": "#A9A9A4",
+                        "_css_classes": "dnr-frentes",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a567d1a",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-at__cap",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "5d35948",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/torres-ambar.webp",
+                          "id": "",
+                          "alt": "Fachadas de vidro âmbar vistas de baixo para cima",
+                          "source": "library"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "dnr-at__figura"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ef067db",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "2",
+                        "header_size": "div",
+                        "title_color": "#C9A24A",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(88px, 9vw, 164px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 0.8,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.05,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "2bc4251",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Direito Empresarial",
+                        "header_size": "h3",
+                        "title_color": "#F1F1EE",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(38px, 4.4vw, 76px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.03,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "84fdcfc",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Assessoria a empresas e sócios nas decisões que definem o negócio: como ele se organiza, contrata, cresce e se protege.</p>",
+                        "text_color": "#D2D2CD",
+                        "_css_classes": "dnr-at__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(18px, 1.3vw, 21px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "63271b9",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<ul><li><strong>Direito societário</strong><span>Relações entre sócios, reorganizações e alterações contratuais.</span></li><li><strong>Propriedade industrial e títulos de crédito</strong><span>Proteção de ativos e segurança nas operações comerciais.</span></li><li><strong>Direito falimentar</strong><span>Atuação em situações de crise e insolvência empresarial.</span></li></ul>",
+                        "text_color": "#A9A9A4",
+                        "_css_classes": "dnr-frentes",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c8a29d4",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-at__cap",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "b20b5ec",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/sala-reuniao.webp",
+                          "id": "",
+                          "alt": "Mesa de reunião longa diante de janelas amplas",
+                          "source": "library"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "dnr-at__figura"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "864cf26",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "3",
+                        "header_size": "div",
+                        "title_color": "#C9A24A",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(88px, 9vw, 164px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 0.8,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.05,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3790b3b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Consultoria Empresarial",
+                        "header_size": "h3",
+                        "title_color": "#F1F1EE",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(38px, 4.4vw, 76px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.03,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c91d9f6",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Para empresas que precisam de um jurídico completo sem mantê-lo internamente. A DNR assume os litígios e orienta as relações comerciais.</p>",
+                        "text_color": "#D2D2CD",
+                        "_css_classes": "dnr-at__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(18px, 1.3vw, 21px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ad8ba86",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<ul><li><strong>Terceirização de departamento jurídico</strong><span>Cobertura integral das demandas da pessoa jurídica, com profissionais dedicados a cada segmento.</span></li><li><strong>Assessoria jurídica empresarial</strong><span>Consultoria contínua e direcionamento comercial para relações mercantis mais seguras.</span></li></ul>",
+                        "text_color": "#A9A9A4",
+                        "_css_classes": "dnr-frentes",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c1cde29",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-at__demais"
+          },
+          "elements": [
+            {
+              "id": "ed3f54b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Também atuamos em",
+                "header_size": "h3",
+                "title_color": "#F1F1EE",
+                "_css_classes": "",
+                "typography_typography": "custom",
+                "typography_font_family": "Newsreader",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(26px, 2.4vw, 40px)",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "9f62e75",
+              "elType": "widget",
+              "widgetType": "toggle",
+              "isInner": false,
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "bb6564c",
+                    "tab_title": "Direito do Trabalho",
+                    "tab_content": "<p>Atuação voltada a reduzir contingências trabalhistas e a defender a empresa em reclamações.</p>"
+                  },
+                  {
+                    "_id": "a6c6a5f",
+                    "tab_title": "Direito Imobiliário",
+                    "tab_content": "<p>Condução de questões imobiliárias em busca da solução mais rápida e menos onerosa para o cliente.</p>"
+                  },
+                  {
+                    "_id": "291a4f4",
+                    "tab_title": "Arbitragem",
+                    "tab_content": "<p>Atuação em câmaras e tribunais arbitrais no Ceará. A equipe conta com um árbitro atuante no setor.</p>"
+                  },
+                  {
+                    "_id": "772558b",
+                    "tab_title": "Direito Civil",
+                    "tab_content": "<p>Obrigações, contratos, família, direitos reais, sucessões, direitos autorais e responsabilidade civil.</p>"
+                  },
+                  {
+                    "_id": "139b2b2",
+                    "tab_title": "Direito Penal",
+                    "tab_content": "<p>Defesa técnica dos interesses do cliente em matéria criminal.</p>"
+                  }
+                ],
+                "title_html_tag": "h4",
+                "selected_icon": {
+                  "value": "fas fa-plus",
+                  "library": "fa-solid"
+                },
+                "selected_active_icon": {
+                  "value": "fas fa-minus",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "border_width": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "title_color": "#F1F1EE",
+                "tab_active_color": "#C9A24A",
+                "icon_color": "#C9A24A",
+                "icon_active_color": "#C9A24A",
+                "content_color": "#A9A9A4",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Newsreader",
+                "title_typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(26px, 2.7vw, 44px)",
+                  "sizes": []
+                },
+                "title_typography_font_weight": "400",
+                "_css_classes": "dnr-areas"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | atuacao",
+  "type": "container"
+}

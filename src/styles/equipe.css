@@ -1,0 +1,42 @@
+.eq { padding-block: var(--secao); background: var(--mineral); }
+.eq__topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 80px); }
+.eq__topo > p { max-width: 30ch; }
+.eq__pessoa { position: relative; }
+.eq__retrato { position: relative; overflow: hidden; background: var(--grafite-2); }
+/* Fotos de origens diferentes lado a lado: o preto e branco as reúne. */
+.eq__retrato img { filter: grayscale(1) contrast(1.04); }
+.eq__bio h3 { font-size: clamp(27px, 2.4vw, 42px); line-height: 1.06; letter-spacing: -0.02em; }
+.eq__papel { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 10px; font-weight: 600; color: #6f5317; }
+.eq__papel span { font-weight: 400; color: var(--cinza); }
+.eq__texto { margin-top: 20px; }
+.eq__texto p + p { margin-top: 12px; }
+
+@media (min-width: 901px) {
+  .eq__fila { display: flex; gap: 10px; height: clamp(500px, 42vw, 680px); }
+  .eq__pessoa { flex: 1 1 0; min-width: 0; display: flex; overflow: hidden; background: var(--papel); transition: flex-grow 0.9s var(--saida); }
+  .eq__pessoa--ativa { flex-grow: 6.4; }
+  .eq__abrir { position: absolute; inset: 0; z-index: 2; }
+  .eq__abrir:focus-visible { outline-offset: -6px; }
+  .eq__pessoa--ativa .eq__abrir { pointer-events: none; }
+  .eq__retrato { flex: 0 0 auto; width: 100%; height: 100%; transition: width 0.9s var(--saida); }
+  .eq__pessoa--ativa .eq__retrato { width: 52%; }
+  .eq__retrato img { transition: filter 0.6s, scale 0.9s var(--saida); }
+  .eq__pessoa:not(.eq__pessoa--ativa) .eq__retrato img { filter: grayscale(1) brightness(0.72); }
+  .eq__pessoa:not(.eq__pessoa--ativa) .eq__retrato { background: var(--ouro); }
+  .eq__pessoa:not(.eq__pessoa--ativa):is(:hover, :focus-within) .eq__retrato img { filter: grayscale(1) brightness(1.15); mix-blend-mode: multiply; scale: 1.03; }
+  .eq__bio { flex: 1 0 48%; overflow: hidden; visibility: hidden; opacity: 0; transition: opacity 0.2s, visibility 0.2s; }
+  .eq__pessoa--ativa .eq__bio { visibility: visible; opacity: 1; transition: opacity 0.6s 0.4s; }
+  .eq__bio-dentro { height: 100%; display: flex; flex-direction: column; padding: clamp(20px, 2vw, 36px); overflow-y: auto; }
+  .eq__texto { margin-top: auto; padding-top: 20px; font-size: 16px; line-height: 1.5; }
+}
+@media (max-width: 900px) {
+  .eq__fila { display: grid; gap: 64px; }
+  .eq__abrir { display: none; }
+  .eq__retrato { width: 78%; aspect-ratio: 4 / 4.7; }
+  .eq__pessoa:nth-child(even) .eq__retrato { margin-left: auto; }
+  .eq__bio { margin-top: 22px; }
+}
+@media (min-width: 600px) and (max-width: 900px) {
+  .eq__pessoa { display: grid; grid-template-columns: 2fr 3fr; gap: 32px; align-items: end; }
+  .eq__retrato { width: 100%; }
+}

@@ -1,0 +1,896 @@
+{
+  "content": [
+    {
+      "id": "8d99fd4",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-eq",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#DFDFDA",
+        "_element_id": "equipe"
+      },
+      "elements": [
+        {
+          "id": "71103fa",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-eq__topo"
+          },
+          "elements": [
+            {
+              "id": "3706bec",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Quem assina o trabalho",
+                "header_size": "h2",
+                "title_color": "#1B1B1C",
+                "_css_classes": "mv-linhas",
+                "typography_typography": "custom",
+                "typography_font_family": "Newsreader",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(38px, 5vw, 84px)",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.02,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.025,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "087c8fa",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Direito, contabilidade, auditoria e arbitragem na mesma mesa.</p>",
+                "text_color": "#1B1B1C",
+                "_css_classes": "",
+                "typography_typography": "custom",
+                "typography_font_family": "Schibsted Grotesk",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "17px",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "9e7256d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-eq__fila"
+          },
+          "elements": [
+            {
+              "id": "f5a8c85",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "a978b78",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-deusimar.webp",
+                      "id": "",
+                      "alt": "Retrato de Deusimar Nogueira Rocha",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f42d56c",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "981a089",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Deusimar Nogueira Rocha",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "730ad0f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Direção</strong></p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "bc9bdd1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Árbitro, mediador e consultor empresarial.</p><p>Dedicou 18 anos à auditoria nacional da General Motors do Brasil. Hoje se dedica à intermediação de grandes transações.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "3d14ec8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa ativa"
+              },
+              "elements": [
+                {
+                  "id": "aeb3d1f",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-deusimar-filho.webp",
+                      "id": "",
+                      "alt": "Retrato de Deusimar Nogueira Rocha Filho",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "5a9edbe",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "fbab400",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Deusimar Nogueira Rocha Filho",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d29ef0b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Representante jurídico</strong> OAB/CE 19.308</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "f740501",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Atua na defesa de empresas em âmbito administrativo e judicial desde 2007. É autor de diversos artigos e pareceres.</p><p>Bacharel em Ciências Contábeis pela Universidade Federal do Ceará, com MBA em Direito Tributário e LLM em Direito Empresarial pela FGV-RIO. Pós-graduado em Processo Civil pelo Centro Universitário 7 de Setembro.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "863f22d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "3daf98c",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-glauciene.webp",
+                      "id": "",
+                      "alt": "Retrato de Glauciene de Sousa Julião Rocha",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "770b755",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "bb1de51",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Glauciene de Sousa Julião Rocha",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b0d970d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Advogada</strong> OAB/CE 36.144</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b6f86f2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Especialista em Direito Tributário pela Damásio Educacional (São Paulo).</p><p>Advoga em contencioso e consultoria desde 2017.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b0d3d6e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "8f191eb",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-willian.webp",
+                      "id": "",
+                      "alt": "Retrato de Willian de Melo Rebouças",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "25739b9",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "0edb495",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Willian de Melo Rebouças",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4921b1f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Advogado</strong> OAB/CE 48.096</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b3a4f21",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Atua em Direito Criminal, de Família e do Consumidor.</p><p>Membro efetivo da Comissão de Defesa do Consumidor e da Comissão de Direito Penitenciário da OAB/CE.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "f22bb06",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "8c17623",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-victor.webp",
+                      "id": "",
+                      "alt": "Retrato de Victor Emanuel de Melo Targino",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "51b8e1f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "94808fb",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Victor Emanuel de Melo Targino",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "1784bf8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Advogado</strong></p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7c3f3dd",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Formação em Direito pela Universidade de Fortaleza (Unifor).</p><p>Foi assessor jurídico no 5º Ofício Cível e no 2º Ofício Criminal da Defensoria Pública da União.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | equipe",
+  "type": "container"
+}

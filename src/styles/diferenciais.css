@@ -1,0 +1,18 @@
+.df { padding-top: var(--secao); background: var(--papel); }
+.df__lista { margin-top: clamp(48px, 6vw, 104px); }
+.df__item { display: grid; grid-template-columns: 7fr 4fr; gap: 12px clamp(32px, 6vw, 112px); align-items: baseline; padding-block: clamp(18px, 1.9vw, 34px); }
+.df__item h3 { font-size: clamp(38px, 6.6vw, 118px); font-weight: 300; line-height: 0.98; letter-spacing: -0.04em; }
+.df__item p { max-width: 36ch; }
+/* Faixa dourada: o único dado numérico do site é também o maior campo da cor. */
+.df__brasil { margin-top: var(--secao); padding-block: clamp(64px, 8vw, 136px); background: var(--ouro); }
+.df__brasil .caixa { display: grid; grid-template-columns: auto 1fr; gap: 32px clamp(32px, 6vw, 112px); align-items: end; }
+.df__numero { display: flex; align-items: flex-end; gap: 20px; font: 300 clamp(112px, 15vw, 270px)/0.78 var(--titulos); letter-spacing: -0.06em; font-feature-settings: "lnum"; }
+.df__numero small { width: 9em; font: 500 18px/1.35 var(--textos); letter-spacing: 0; }
+.df__ufs { display: grid; grid-template-columns: repeat(27, 1fr); gap: clamp(3px, 0.6vw, 10px); height: clamp(96px, 11vw, 200px); }
+.df__uf { background: rgb(27 27 28 / 0.18); }
+.df__uf--ativa { background: var(--grafite); }
+.df__nota { grid-column: 2; max-width: 52ch; font-size: 16px; }
+@media (max-width: 900px) {
+  .df__item, .df__brasil .caixa { grid-template-columns: 1fr; }
+  .df__nota { grid-column: 1; }
+}

@@ -1,0 +1,80 @@
+/* Grafite e dourado do logotipo, papel mineral e nogueira da sede.
+   Dourado em áreas e sobre escuro; bronze quando é texto pequeno sobre claro. */
+:root {
+  --grafite: #1b1b1c;
+  --grafite-2: #29292b;
+  --papel: #f1f1ee;
+  --mineral: #dfdfda;
+  --cinza: #5e5e5b;
+  --cinza-claro: #a9a9a4;
+  --nogueira: #2a1a12;
+  --bronze: #86651f;
+  --ouro: #c9a24a;
+  --fio: rgb(27 27 28 / 0.18);
+  --fio-claro: rgb(241 241 238 / 0.2);
+
+  --titulos: var(--f-titulos), "Newsreader", Georgia, serif;
+  --textos: var(--f-textos), "Schibsted Grotesk", system-ui, sans-serif;
+
+  --margem: clamp(20px, 4.2vw, 72px);
+  --secao: clamp(96px, 13vw, 208px);
+  --barra: 80px;
+  --saida: cubic-bezier(0.16, 1, 0.3, 1);
+}
+@media (max-width: 900px) {
+  :root { --barra: 64px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+html.travado, html.travado body { overflow: hidden; }
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--grafite);
+  font: 400 17px/1.6 var(--textos);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+img, svg, iframe { display: block; max-width: 100%; }
+img { object-fit: cover; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+input, textarea { font: inherit; color: inherit; }
+h1, h2, h3, h4, p, figure { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+address { font-style: normal; }
+figure { position: relative; overflow: hidden; }
+::selection { background: var(--ouro); color: var(--grafite); }
+:focus-visible { outline: 2px solid var(--ouro); outline-offset: 4px; }
+
+.caixa { width: 100%; max-width: 1920px; margin-inline: auto; padding-inline: var(--margem); }
+/* A folha dourada aparece antes da fotografia (ver Movimento.tsx). */
+figure.mv-mascara { background: var(--ouro); }
+.pular { position: fixed; z-index: 200; top: 12px; left: 12px; padding: 12px 18px; background: var(--ouro); color: var(--grafite); transform: translateY(-200%); }
+.pular:focus { transform: none; }
+
+h1, h2, h3, .cd__nome { font-family: var(--titulos); font-weight: 400; text-wrap: balance; font-optical-sizing: auto; }
+.titulo { font-size: clamp(38px, 5vw, 84px); line-height: 1.02; letter-spacing: -0.025em; }
+/* A máscara das linhas precisa de folga para acentos e descendentes. */
+.linha { padding-block: 0.1em 0.14em; margin-block: -0.1em -0.14em; }
+.linha-mask { padding-block: 0.1em 0.14em; margin-block: -0.1em -0.14em; }
+
+.elo { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; font-weight: 500; background: linear-gradient(var(--ouro), var(--ouro)) 0 calc(100% - 7px) / 100% 2px no-repeat; transition: background-size 0.6s var(--saida); }
+.seta { flex: none; transition: transform 0.6s var(--saida); }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; line-height: 1.4; color: var(--cinza); }
+.meta span, .meta a { color: var(--bronze); font-weight: 600; }
+
+.botao { min-height: 56px; padding: 16px 32px; background: var(--ouro); color: var(--grafite); font-weight: 600; transition: background-color 0.3s; }
+.botao:disabled { opacity: 0.6; cursor: wait; }
+
+@media (hover: hover) {
+  .elo:hover { background-size: 0% 2px; background-position: 100% calc(100% - 7px); }
+  .elo:hover .seta { transform: translateX(5px); }
+  .botao:hover { background: var(--papel); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-delay: 0s !important; transition-duration: 0.001ms !important; }
+}

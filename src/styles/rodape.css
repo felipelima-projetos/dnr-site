@@ -1,0 +1,15 @@
+.rod { background: var(--grafite); color: var(--papel); padding-top: clamp(64px, 7vw, 120px); overflow: hidden; }
+.rod__grade { display: grid; grid-template-columns: 6fr 5fr; gap: 56px clamp(40px, 8vw, 144px); }
+.rod__frase { max-width: 13em; font: 400 clamp(26px, 2.4vw, 40px)/1.15 var(--titulos); letter-spacing: -0.02em; }
+.rod address { margin-top: 32px; color: var(--cinza-claro); }
+.rod__canais { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 20px; }
+.rod__canais a, .rod nav a { display: inline-block; padding-block: 8px; text-decoration: underline transparent; text-underline-offset: 6px; transition: text-decoration-color 0.3s; }
+.rod h2 { font-size: 24px; color: var(--ouro); }
+.rod nav ul { columns: 2; column-gap: 32px; margin-top: 14px; font-size: 16px; color: var(--cinza-claro); }
+.rod nav li { break-inside: avoid; }
+.rod__marca { margin-top: clamp(56px, 7vw, 120px); }
+.rod__marca .logo { width: 100%; height: auto; }
+.rod__legal { padding-block: 28px; font-size: 15px; color: var(--cinza-claro); }
+@media (hover: hover) { .rod__canais a:hover, .rod nav a:hover { text-decoration-color: var(--ouro); } }
+@media (max-width: 900px) { .rod__grade { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .rod nav ul { columns: 1; } }

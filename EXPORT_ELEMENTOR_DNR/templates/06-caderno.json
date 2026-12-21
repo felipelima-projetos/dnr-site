@@ -1,0 +1,915 @@
+{
+  "content": [
+    {
+      "id": "dc471fb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-cd",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE",
+        "_element_id": "caderno"
+      },
+      "elements": [
+        {
+          "id": "f1a33bc",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Caderno DNR",
+            "header_size": "h2",
+            "title_color": "#1B1B1C",
+            "_css_classes": "mv-linhas",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(56px, 15.4vw, 300px)",
+              "sizes": []
+            },
+            "typography_font_weight": "300",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 0.9,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.055,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "8e1cebb",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>Tributos, empresas e legislação, explicados para quem administra.</p>",
+            "text_color": "#1B1B1C",
+            "_css_classes": "dnr-cd__faixa",
+            "typography_typography": "custom",
+            "typography_font_family": "Schibsted Grotesk",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "16px",
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.6,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "dc6d5ba",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-cd__capa"
+          },
+          "elements": [
+            {
+              "id": "bd216a8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__manchete",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "cf63ce8",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/torres-convergem.webp",
+                      "id": "",
+                      "alt": "Torres comerciais vistas do chão, convergindo para o céu",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-cd__foto mv-mascara"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9ac662a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Direito Tributário</strong> 19 de novembro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d744876",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "2027 não é apenas mais um ano fiscal",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/reforma-tributaria-2027/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(40px, 5.6vw, 100px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.035,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "a60a66d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>CBS, nova etapa do IBS e Imposto Seletivo entram em cena a partir de janeiro. O efeito vai além do tributo: alcança custos, preços e contratos.</p>",
+                    "text_color": "#5E5E5B",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "6e3c476",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__coluna"
+              },
+              "elements": [
+                {
+                  "id": "427e4a0",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-cd__nota",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "734287e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Legislação e atualizações</strong> 21 de dezembro de 2026</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "dnr-meta",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "14px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "8f29e7d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "A escala 5x2 já começou. O fim de ano também.",
+                        "header_size": "h3",
+                        "link": {
+                          "url": "/escala-5x2-fim-de-ano/",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "title_color": "#1B1B1C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(26px, 2.1vw, 38px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.08,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7cb1b2e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>A mudança na jornada chega no período de maior movimento do comércio, da hotelaria e da logística. O que a empresa precisa revisar.</p>",
+                        "text_color": "#5E5E5B",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "70081fe",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-cd__nota",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "3f20765",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>O escritório</strong> 3 de dezembro de 2026</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "dnr-meta",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "14px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e853e99",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Presença judicial em 16 das 27 unidades da Federação",
+                        "header_size": "h3",
+                        "link": {
+                          "url": "/atuacao-em-todas-as-regioes/",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "title_color": "#1B1B1C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(26px, 2.1vw, 38px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.08,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "121d0e8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>A atuação da DNR alcança as cinco regiões do país, com atividades consultivas em outros dois estados.</p>",
+                        "text_color": "#5E5E5B",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "e1aec73",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-cd__nota",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "d245fed",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Legislação e atualizações</strong> 6 de novembro de 2026</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "dnr-meta",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "14px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b251ccf",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "O MEI vai poder crescer mais",
+                        "header_size": "h3",
+                        "link": {
+                          "url": "/mei-novos-limites/",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "title_color": "#1B1B1C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(26px, 2.1vw, 38px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.08,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d59409f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Limite de faturamento maior e até dois funcionários a partir de 2027. As novas regras pedem mais planejamento.</p>",
+                        "text_color": "#5E5E5B",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f2f36aa",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-cd__pe"
+          },
+          "elements": [
+            {
+              "id": "d1cd277",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image": {
+                  "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/escritorio-vazio.webp",
+                  "id": "",
+                  "alt": "Escritório amplo e quase vazio, na penumbra",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_css_classes": "dnr-cd__foto-pe mv-mascara"
+              },
+              "elements": []
+            },
+            {
+              "id": "6e4b9ab",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__curta",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "5d888c8",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Direito Empresarial</strong> 27 de outubro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f780782",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Nem todo problema empresarial faz barulho quando começa",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/encerrar-uma-etapa/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.1vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.08,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "7002da4",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__curta",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "7fc1b83",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Direito Tributário</strong> 14 de outubro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e3c7062",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "O perfil de quem compra pode mudar a conta do seu imposto",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/quem-compra-da-sua-empresa/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.1vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.08,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "a5f90d2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__curta",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "c3bb093",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Legislação e atualizações</strong> 5 de outubro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "61d92e7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "A CLT passou a exigir mais do que uma campanha de outubro",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/exames-preventivos-clt/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.1vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.08,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | caderno",
+  "type": "container"
+}

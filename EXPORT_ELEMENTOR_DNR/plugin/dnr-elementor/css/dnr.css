@@ -1,0 +1,166 @@
+/* DNR para Elementor. Cores, tamanhos e textos são editáveis nos controles de
+   cada widget; aqui ficam as composições que o Elementor não monta sozinho.
+   O layout abaixo funciona sem JavaScript. A classe .dnr-mov (posta por dnr.js
+   fora do editor e só quando há movimento permitido) ativa as cenas de scroll. */
+
+[class*="dnr-"] { --margem: clamp(20px, 4.2vw, 72px); --ouro: #c9a24a; --fio: rgb(27 27 28 / .18); --fio-claro: rgb(241 241 238 / .2); }
+[class*="dnr-"] .elementor-heading-title { text-wrap: balance; }
+[class*="dnr-"] .elementor-widget-text-editor p { margin: 0; }
+[class*="dnr-"] .elementor-widget-text-editor p + p { margin-top: 1em; }
+[class*="dnr-"] .elementor-widget-text-editor a { color: inherit; }
+/* Containers de composição usam grid: o Elementor os cria como flex. */
+.e-con.dnr-ano, .e-con.dnr-sede, .e-con.dnr-at__cena, .e-con.dnr-at__demais, .e-con.dnr-df__item, .e-con.dnr-br, .e-con.dnr-cd__capa, .e-con.dnr-cd__pe, .e-con.dnr-ct__grade, .e-con.dnr-rod__grade { display: grid; }
+:is(.dnr-ano, .dnr-sede, .dnr-at__cena, .dnr-at__demais, .dnr-df__item, .dnr-br, .dnr-cd__capa, .dnr-cd__pe, .dnr-ct__grade, .dnr-rod__grade) > .elementor-element { min-width: 0; width: 100%; }
+.dnr-elo .elementor-button { padding: 10px 0; border-radius: 0; background: linear-gradient(#c9a24a, #c9a24a) 0 100% / 100% 2px no-repeat !important; transition: background-size .6s cubic-bezier(.16, 1, .3, 1); }
+.dnr-elo .elementor-button:hover { background-size: 0 2px !important; }
+.linha, .linha-mask { padding-block: .1em .14em; margin-block: -.1em -.14em; }
+
+/* ── Abertura: layout estático ── */
+.dnr-ab, .dnr-ab__palco { position: relative; }
+.e-con.dnr-ab__palco { display: grid; grid-template-columns: 58fr 42fr; }
+.e-con.dnr-ab__moldura { display: contents; }
+.dnr-ab__fachada { grid-area: 1 / 1 / 2 / 3; height: 100vh; height: 100svh; position: relative; background: #1b1b1c; }
+.dnr-ab__fachada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(12 12 13 / .82), rgb(12 12 13 / .12) 58%, rgb(12 12 13 / .3)); }
+.dnr-ab__dentro { grid-area: 2 / 2; height: 76vh; margin: 96px 0 0; padding-right: var(--margem); }
+:is(.dnr-ab__fachada, .dnr-ab__dentro) :is(.elementor-widget-container, img), :is(.dnr-ab__fachada, .dnr-ab__dentro) img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.e-con.dnr-ab__copia { grid-area: 1 / 1 / 2 / 3; z-index: 2; align-self: end; flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 32px 6vw; padding: 0 var(--margem) clamp(32px, 6vh, 72px); }
+.e-con.dnr-ab__copia > .elementor-element { width: auto; }
+.e-con.dnr-ab__copia > .dnr-ab__sub { max-width: 330px; }
+.e-con.dnr-ab__escritorio { grid-area: 2 / 1; margin-top: 96px; padding: 0 7vw 0 var(--margem); justify-content: space-between; gap: 32px; }
+.dnr-ab__escritorio p { max-width: 46ch; }
+
+/* Abertura: cena de scroll */
+.dnr-mov .dnr-ab { height: 340vh; --t: 14vh; --r: var(--margem); --b: 8vh; --l: 58vw; }
+.dnr-mov .e-con.dnr-ab__palco { display: block; position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.dnr-mov .e-con.dnr-ab__moldura { --p: 0; display: block; position: absolute; inset: 0; clip-path: inset(calc(var(--t) * var(--p)) calc(var(--r) * var(--p)) calc(var(--b) * var(--p)) calc(var(--l) * var(--p))); }
+.dnr-mov .dnr-ab__fachada { position: absolute; inset: 0; height: 100%; overflow: hidden; }
+.dnr-mov .dnr-ab__fachada::after { opacity: var(--veu, 1); }
+.dnr-mov .dnr-ab__dentro { position: absolute; inset: var(--t) var(--r) var(--b) var(--l); width: auto; height: auto; margin: 0; padding: 0; overflow: hidden; clip-path: inset(100% 0 0 0); }
+.dnr-mov .e-con.dnr-ab__copia { position: absolute; inset: auto 0 0; width: 100%; }
+.dnr-mov .e-con.dnr-ab__escritorio { position: absolute; margin: 0; padding: 0; left: var(--margem); top: 14vh; bottom: 8vh; width: calc(var(--l) - var(--margem) - 7vw); }
+
+/* ── Trajetória ── */
+.dnr-ano { grid-template-columns: auto minmax(0, 420px); justify-content: start; align-items: end; gap: 24px clamp(32px, 5vw, 96px); margin-bottom: clamp(56px, 7vw, 120px); }
+.dnr-ano--fim { justify-content: end; }
+.dnr-ano__texto { gap: 10px; }
+.dnr-manifesto { max-width: 1240px; margin: clamp(40px, 6vw, 88px) auto clamp(96px, 13vw, 208px); }
+.dnr-sede { grid-template-columns: 1fr 1fr; gap: clamp(32px, 7vw, 128px); align-items: end; }
+.dnr-sede__foto { aspect-ratio: 4 / 5; overflow: hidden; }
+:is(.dnr-sede__foto, .dnr-cd__foto, .dnr-cd__foto-pe) :is(.elementor-widget-container, img), :is(.dnr-sede__foto, .dnr-cd__foto, .dnr-cd__foto-pe) img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ── Atuação ── */
+.dnr-at__titulo { max-width: 1500px; }
+.dnr-at__cena, .dnr-at__demais { grid-template-columns: 5fr 6fr; gap: clamp(32px, 7vw, 128px); margin-top: clamp(64px, 8vw, 128px); }
+.dnr-at__cap { padding-bottom: 14vh; gap: 20px; }
+.dnr-at__figura { aspect-ratio: 5 / 4; }
+:is(.dnr-at__figura, .dnr-at__camada) :is(.elementor-widget-container, img), :is(.dnr-at__figura, .dnr-at__camada) img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dnr-at__palco { display: none !important; }
+.dnr-at__cena { grid-template-columns: 1fr; }
+.dnr-at__texto { max-width: 720px; }
+.dnr-frentes ul, .dnr-rod__links ul { list-style: none; margin: 0; padding: 0; }
+.dnr-frentes ul { margin-top: 20px; }
+.dnr-frentes li { display: grid; grid-template-columns: 1fr 1.15fr; gap: 8px 32px; padding-block: 22px; border-top: 1px solid var(--fio-claro); }
+.dnr-frentes strong { color: #f1f1ee; font-weight: 600; line-height: 1.35; }
+.dnr-frentes span { font-size: 16px; }
+.dnr-areas .elementor-toggle-item { border-top: 1px solid var(--fio-claro); }
+.dnr-areas .elementor-tab-title { padding: 20px 0 !important; border: 0 !important; }
+.dnr-areas .elementor-tab-content { padding: 0 0 28px !important; border: 0 !important; }
+@media (min-width: 901px) {
+  .dnr-mov .dnr-at__cena { grid-template-columns: 5fr 6fr; }
+  .dnr-mov .dnr-at__palco { display: block !important; position: sticky; top: 12vh; height: 76vh; overflow: hidden; }
+  .dnr-mov .dnr-at__camada { position: absolute; inset: 0; overflow: hidden; }
+  .dnr-mov .dnr-at__figura { display: none; }
+  .dnr-mov .dnr-at__cap { min-height: 84vh; }
+}
+
+/* ── Diferenciais ── */
+.dnr-df__lista { margin-top: clamp(48px, 6vw, 104px); }
+.dnr-df__item { grid-template-columns: 7fr 4fr; align-items: baseline; gap: 12px clamp(32px, 6vw, 112px); padding-block: clamp(18px, 1.9vw, 34px); }
+.dnr-br { grid-template-columns: auto 1fr; align-items: end; gap: 32px clamp(32px, 6vw, 112px); margin-top: clamp(96px, 13vw, 208px); }
+.e-con.dnr-br__numero { flex-direction: row; align-items: flex-end; gap: 20px; }
+.e-con.dnr-br__numero > .elementor-element { width: auto; max-width: 9em; }
+.dnr-br__nota { grid-column: 2; max-width: 560px; }
+.dnr-ufs { display: grid; grid-template-columns: repeat(27, 1fr); gap: clamp(3px, .6vw, 10px); height: clamp(96px, 11vw, 200px); }
+.dnr-ufs span { background: rgb(27 27 28 / .18); }
+.dnr-ufs .on { background: #1b1b1c; }
+
+/* ── Equipe ── */
+.e-con.dnr-eq__topo { flex-flow: row wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 80px); }
+.e-con.dnr-eq__topo > .elementor-element { width: auto; max-width: 100%; }
+.dnr-eq__retrato :is(.elementor-widget-container, img), .dnr-eq__retrato img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+.dnr-eq__retrato img { filter: grayscale(1) contrast(1.04); }
+.e-con.dnr-eq__fila { gap: 64px; }
+.e-con.dnr-eq__pessoa { flex-direction: column; gap: 22px; }
+.dnr-eq__retrato { width: 78%; aspect-ratio: 4 / 4.7; overflow: hidden; }
+.e-con.dnr-eq__bio { gap: 12px; }
+@media (min-width: 901px) {
+  .e-con.dnr-eq__fila { flex-direction: row; flex-wrap: nowrap; gap: 10px; height: clamp(500px, 42vw, 680px); }
+  .e-con.dnr-eq__pessoa { flex: 1 1 0; min-width: 0; width: auto; height: 100%; flex-direction: row; flex-wrap: nowrap; gap: 0; overflow: hidden; background: #f1f1ee; cursor: pointer; transition: flex-grow .9s cubic-bezier(.16, 1, .3, 1); }
+  .e-con.dnr-eq__pessoa.ativa { flex-grow: 6.4; cursor: default; }
+  .dnr-eq__retrato { flex: 0 0 auto; width: 100%; height: 100%; aspect-ratio: auto; transition: width .9s cubic-bezier(.16, 1, .3, 1); }
+  .ativa > .dnr-eq__retrato { width: 52%; }
+  .dnr-eq__pessoa:not(.ativa) img { filter: grayscale(1) brightness(.72); }
+  .dnr-eq__pessoa:not(.ativa) > .dnr-eq__retrato { background: #c9a24a; }
+  .dnr-eq__pessoa:not(.ativa):is(:hover, :focus-within) img { filter: grayscale(1) brightness(1.15); mix-blend-mode: multiply; }
+  .e-con.dnr-eq__bio { flex: 0 0 48%; width: 48%; height: 100%; padding: clamp(20px, 2vw, 36px); overflow-y: auto; visibility: hidden; opacity: 0; }
+  .ativa > .e-con.dnr-eq__bio { visibility: visible; opacity: 1; transition: opacity .6s .4s; }
+  .dnr-eq__texto { margin-top: auto; }
+}
+
+/* ── Caderno ── */
+.dnr-cd__faixa { margin-top: clamp(20px, 2.4vw, 40px); padding-block: 16px 14px; border-top: 5px solid #c9a24a; border-bottom: 1px solid #1b1b1c; }
+.dnr-cd__capa { grid-template-columns: 8fr 4fr; gap: clamp(28px, 3.6vw, 64px); margin-top: clamp(28px, 3vw, 48px); }
+.dnr-cd__foto { aspect-ratio: 16 / 10; overflow: hidden; }
+.dnr-cd__coluna { padding-left: clamp(28px, 3.6vw, 64px) !important; border-left: 1px solid var(--fio) !important; }
+.dnr-cd__nota + .dnr-cd__nota { margin-top: 32px; padding-top: 32px !important; border-top: 1px solid var(--fio) !important; }
+.dnr-cd__pe { grid-template-columns: 5fr 4fr 2.4fr 2.4fr; gap: clamp(28px, 3vw, 56px); margin-top: clamp(40px, 5vw, 88px); padding-top: clamp(28px, 3vw, 48px) !important; border-top: 1px solid #1b1b1c !important; }
+.dnr-cd__foto-pe { aspect-ratio: 4 / 3; overflow: hidden; }
+
+/* ── Contato e rodapé ── */
+.dnr-ct__grade, .dnr-rod__grade { grid-template-columns: 6fr 5fr; gap: 72px clamp(40px, 8vw, 144px); }
+.dnr-form { align-self: end; }
+.dnr-form :is(input, textarea).elementor-field { padding: 12px 0; border: 0; border-bottom: 1px solid var(--ouro); border-radius: 0; background: none; font: 400 22px/1.4 "Newsreader", serif; }
+.dnr-form :is(input, textarea).elementor-field:focus { outline: 0; border-color: var(--ouro); box-shadow: 0 2px 0 var(--ouro); }
+.dnr-rod__frase { max-width: 520px; }
+.dnr-rod__links ul { columns: 2; margin-top: 14px; }
+.dnr-rod__links li { padding-block: 6px; break-inside: avoid; }
+.dnr-rod__marca { margin: clamp(56px, 7vw, 120px) 0 28px; }
+.dnr-rod__marca img { width: 100%; }
+.dnr-cab__logo { width: 84px !important; }
+
+@media (max-width: 900px) {
+  .e-con.dnr-ab__palco { grid-template-columns: 1fr; }
+  .dnr-ab__fachada, .e-con.dnr-ab__copia { grid-area: 1 / 1; }
+  .e-con.dnr-ab__copia { flex-direction: column; align-items: flex-start; }
+  .dnr-ab__dentro { grid-area: 2 / 1; height: 60vh; margin-top: 64px; padding-inline: var(--margem); }
+  .e-con.dnr-ab__escritorio { grid-area: 3 / 1; margin-top: 28px; padding: 0 var(--margem); }
+  .dnr-mov .dnr-ab { height: 300vh; --t: 76px; --l: var(--margem); --b: 57svh; }
+  .dnr-mov .e-con.dnr-ab__escritorio { left: var(--margem); right: var(--margem); width: auto; top: calc(43svh + 24px); bottom: 20px; justify-content: flex-start; gap: 14px; }
+  .dnr-ano, .dnr-sede, .dnr-at__demais, .dnr-df__item, .dnr-br, .dnr-cd__capa, .dnr-cd__pe, .dnr-ct__grade, .dnr-rod__grade { grid-template-columns: minmax(0, 1fr); }
+  .dnr-br__nota { grid-column: 1; }
+  .dnr-frentes li { grid-template-columns: 1fr; }
+  .dnr-cd__foto { aspect-ratio: 4 / 5; }
+  .dnr-cd__coluna { padding: 32px 0 0 !important; border-left: 0 !important; border-top: 1px solid #1b1b1c !important; }
+}
+
+/* ── Ajustes sobre regras do próprio Elementor (largura e margem de widgets) ── */
+.e-con.dnr-ab__copia > .elementor-element.dnr-ab__titulo { flex: 0 0 auto; max-width: 100%; }
+.e-con.dnr-ab__copia > .elementor-element.dnr-ab__sub { flex: 0 1 330px; max-width: 330px; }
+.e-con.dnr-ab__copia { padding-bottom: calc(clamp(32px, 6vh, 72px) + 80px); }
+.elementor-element.dnr-manifesto { margin: clamp(40px, 6vw, 88px) auto clamp(96px, 13vw, 208px) !important; }
+.elementor-element.dnr-rod__marca { margin: clamp(56px, 7vw, 120px) 0 28px !important; }
+.elementor-element.dnr-cd__faixa { margin-top: clamp(20px, 2.4vw, 40px) !important; }
+.elementor-element.dnr-at__figura { max-width: 860px; }
+.dnr-form, .dnr-form .elementor-button { font-family: "Schibsted Grotesk", sans-serif; }
+.dnr-form .elementor-field-group { margin-bottom: 22px; }
+.dnr-form .elementor-button { min-height: 58px; width: 100%; font-size: 17px; font-weight: 600; }
+
+/* ── Dourado da marca em áreas ── */
+.mv-mascara, .dnr-at__camada { background: #c9a24a; }
+.dnr-mov .dnr-ab__dentro { background: #c9a24a; }
+.dnr-ab__fachada { isolation: isolate; }
+.dnr-ab__fachada::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(100deg, #fff 22%, #e6c673 58%, #c9a24a); mix-blend-mode: multiply; }
+.dnr-ab__fachada::after { z-index: 2; }
+/* Faixa dourada de fora a fora, dentro da seção de diferenciais. */
+.e-con.dnr-df { padding-bottom: 0; }
+.e-con.dnr-br { align-self: center; width: calc(100% + 2 * var(--margem)); max-width: none; margin-inline: calc(-1 * var(--margem)); padding: clamp(64px, 8vw, 136px) var(--margem); }

@@ -1,0 +1,75 @@
+{
+  "content": [
+    {
+      "id": "436bc6f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "14px",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "14px",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-cab",
+        "html_tag": "header",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color": "#F1F1EE"
+      },
+      "elements": [
+        {
+          "id": "9b461c7",
+          "elType": "widget",
+          "widgetType": "image",
+          "isInner": false,
+          "settings": {
+            "image": {
+              "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/logo-dnr-grafite.webp",
+              "id": "",
+              "alt": "DNR Sociedade de Advogados",
+              "source": "library"
+            },
+            "image_size": "full",
+            "_css_classes": "dnr-cab__logo"
+          },
+          "elements": []
+        },
+        {
+          "id": "028214c",
+          "elType": "widget",
+          "widgetType": "nav-menu",
+          "isInner": false,
+          "settings": {
+            "layout": "horizontal",
+            "pointer": "underline",
+            "dropdown": "tablet",
+            "full_width": "stretch",
+            "toggle": "burger",
+            "color_menu_item": "#1B1B1C",
+            "pointer_color_menu_item_hover": "#C9A24A",
+            "menu_typography_typography": "custom",
+            "menu_typography_font_family": "Schibsted Grotesk",
+            "menu_typography_font_weight": "500"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "DNR | cabecalho",
+  "type": "container"
+}

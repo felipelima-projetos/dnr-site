@@ -1,0 +1,4329 @@
+{
+  "content": [
+    {
+      "id": "bd17b2b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "isLinked": false
+        },
+        "css_classes": "dnr-ab",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE",
+        "_element_id": "escritorio"
+      },
+      "elements": [
+        {
+          "id": "7cbf13d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-ab__palco"
+          },
+          "elements": [
+            {
+              "id": "6783a68",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ab__moldura"
+              },
+              "elements": [
+                {
+                  "id": "b05871b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/fachada-curva.webp",
+                      "id": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-ab__fachada"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "72a6504",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/dnr-recepcao.webp",
+                      "id": "",
+                      "alt": "Recepção da DNR em Fortaleza: logotipo em metal sobre painel de madeira",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-ab__dentro"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "99a48c9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ab__copia"
+              },
+              "elements": [
+                {
+                  "id": "21d4a0d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Direito para<br>quem decide.",
+                    "header_size": "h1",
+                    "title_color": "#F1F1EE",
+                    "_css_classes": "dnr-ab__titulo",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(54px, 11.6vw, 232px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.9,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.045,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c24b17f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Advocacia empresarial e tributária em Fortaleza, com atuação em todo o país. Estratégia jurídica e segurança para decisões.</p>",
+                    "text_color": "#F1F1EE",
+                    "_css_classes": "dnr-ab__sub",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ff337f8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ab__escritorio"
+              },
+              "elements": [
+                {
+                  "id": "59d4c08",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Três décadas ao lado de empresas e empresários.",
+                    "header_size": "h2",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(31px, 5.2vw, 96px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.03,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3f86743",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>A DNR nasceu da consultoria empresarial. Por isso, antes de responder à pergunta jurídica, procura entender o negócio que está por trás dela.</p><p>Com sede em Fortaleza, o escritório reúne uma carteira diversificada de clientes, de diferentes segmentos e estados. Muitos permanecem conosco há décadas.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "668634c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-tr",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE"
+      },
+      "elements": [
+        {
+          "id": "470a36e",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-ano "
+          },
+          "elements": [
+            {
+              "id": "386dd29",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "1993",
+                "header_size": "div",
+                "title_color": "#1B1B1C",
+                "_css_classes": "mv-linhas",
+                "typography_typography": "custom",
+                "typography_font_family": "Newsreader",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(140px, 21vw, 400px)",
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 0.86,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.06,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "e5e9391",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ano__texto"
+              },
+              "elements": [
+                {
+                  "id": "372660b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "DNR Consultoria Empresarial",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(24px, 1.9vw, 32px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.15,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ecb004c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>A trajetória começa na consultoria, junto a empresas e empresários.</p>",
+                    "text_color": "#5E5E5B",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "138768e",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-ano dnr-ano--fim"
+          },
+          "elements": [
+            {
+              "id": "86c9962",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "2007",
+                "header_size": "div",
+                "title_color": "#1B1B1C",
+                "_css_classes": "mv-linhas",
+                "typography_typography": "custom",
+                "typography_font_family": "Newsreader",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(140px, 21vw, 400px)",
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 0.86,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.06,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "4f5a1cd",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ano__texto"
+              },
+              "elements": [
+                {
+                  "id": "e9d94b7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "DNR Sociedade de Advogados",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(24px, 1.9vw, 32px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.15,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8cbd0cd",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>A experiência acumulada se torna uma sociedade de advogados, pautada por ética, transparência e excelência técnica.</p>",
+                    "text_color": "#5E5E5B",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2bc178c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Mais do que prestar serviços jurídicos, buscamos compreender a realidade e os desafios de cada cliente, com soluções estratégicas, seguras e alinhadas ao seu negócio.",
+            "header_size": "p",
+            "title_color": "#1B1B1C",
+            "_css_classes": "dnr-manifesto mv-palavras",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(30px, 4.3vw, 76px)",
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.12,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.025,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "3c23111",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-sede"
+          },
+          "elements": [
+            {
+              "id": "ae2844a",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image": {
+                  "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/dnr-sala-reuniao.webp",
+                  "id": "",
+                  "alt": "Sala de reunião da DNR, com mesa de pedra escura e painéis de madeira",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_css_classes": "dnr-sede__foto mv-mascara"
+              },
+              "elements": []
+            },
+            {
+              "id": "8ffcb74",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-sede__texto"
+              },
+              "elements": [
+                {
+                  "id": "958ad1f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "A sede, no centro empresarial da Aldeota",
+                    "header_size": "h2",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "mv-linhas",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 5vw, 84px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.02,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.025,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "28b5abb",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>O escritório está instalado no Office Plaza Business Center, com ambientes planejados para dar conforto e privacidade ao atendimento.</p><p>As salas recebem reuniões presenciais e foram preparadas para encontros por videoconferência, o que permite acompanhar demandas em qualquer parte do país.</p>",
+                    "text_color": "#5E5E5B",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "5364f35",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Rua Vicente Linhares, 500, Aldeota",
+                    "link": {
+                      "url": "https://www.google.com/maps/search/?api=1&query=Office%20Plaza%20Business%20Center%2C%20Rua%20Vicente%20Linhares%2C%20500%2C%20Aldeota%2C%20Fortaleza%20-%20CE",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "button_text_color": "#1B1B1C",
+                    "background_color": "#00000000",
+                    "_css_classes": "dnr-elo",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c70aa6",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-at",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#1B1B1C",
+        "_element_id": "atuacao"
+      },
+      "elements": [
+        {
+          "id": "e13fd9d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Onde a decisão empresarial encontra o Direito",
+            "header_size": "h2",
+            "title_color": "#F1F1EE",
+            "_css_classes": "dnr-at__titulo mv-linhas",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(42px, 7vw, 124px)",
+              "sizes": []
+            },
+            "typography_font_weight": "300",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 0.98,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.035,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "1b83709",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-at__cena"
+          },
+          "elements": [
+            {
+              "id": "18da19a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-at__palco"
+              },
+              "elements": [
+                {
+                  "id": "17592f7",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/escada-luz.webp",
+                      "id": "",
+                      "alt": "Escada de concreto com luz indireta na lateral",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-at__camada"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "68f51ca",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/torres-ambar.webp",
+                      "id": "",
+                      "alt": "Fachadas de vidro âmbar vistas de baixo para cima",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-at__camada"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b2dbc07",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/sala-reuniao.webp",
+                      "id": "",
+                      "alt": "Mesa de reunião longa diante de janelas amplas",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-at__camada"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "867207b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-at__caps"
+              },
+              "elements": [
+                {
+                  "id": "dcaece6",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-at__cap",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "9bb61b7",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/escada-luz.webp",
+                          "id": "",
+                          "alt": "Escada de concreto com luz indireta na lateral",
+                          "source": "library"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "dnr-at__figura"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c1cf806",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "1",
+                        "header_size": "div",
+                        "title_color": "#C9A24A",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(88px, 9vw, 164px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 0.8,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.05,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "74c89af",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Direito Tributário",
+                        "header_size": "h3",
+                        "title_color": "#F1F1EE",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(38px, 4.4vw, 76px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.03,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "6730f26",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>É a área em que a DNR atua em maior escala, da consultoria à defesa, nas esferas municipal, estadual e federal.</p>",
+                        "text_color": "#D2D2CD",
+                        "_css_classes": "dnr-at__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(18px, 1.3vw, 21px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "34baf62",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<ul><li><strong>Gestão de passivos tributários</strong><span>Administração de grandes passivos, com parcerias consolidadas em todo o território nacional.</span></li><li><strong>Planejamento tributário</strong><span>Estudo da carga e da estrutura da empresa antes que a obrigação vire urgência.</span></li><li><strong>Contencioso administrativo e judicial</strong><span>Defesa em autos de infração e representação do contribuinte nas duas vias.</span></li></ul>",
+                        "text_color": "#A9A9A4",
+                        "_css_classes": "dnr-frentes",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c2d827f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-at__cap",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "bb85722",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/torres-ambar.webp",
+                          "id": "",
+                          "alt": "Fachadas de vidro âmbar vistas de baixo para cima",
+                          "source": "library"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "dnr-at__figura"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "dac78c4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "2",
+                        "header_size": "div",
+                        "title_color": "#C9A24A",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(88px, 9vw, 164px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 0.8,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.05,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "30dd318",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Direito Empresarial",
+                        "header_size": "h3",
+                        "title_color": "#F1F1EE",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(38px, 4.4vw, 76px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.03,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "395f37f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Assessoria a empresas e sócios nas decisões que definem o negócio: como ele se organiza, contrata, cresce e se protege.</p>",
+                        "text_color": "#D2D2CD",
+                        "_css_classes": "dnr-at__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(18px, 1.3vw, 21px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "21990e0",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<ul><li><strong>Direito societário</strong><span>Relações entre sócios, reorganizações e alterações contratuais.</span></li><li><strong>Propriedade industrial e títulos de crédito</strong><span>Proteção de ativos e segurança nas operações comerciais.</span></li><li><strong>Direito falimentar</strong><span>Atuação em situações de crise e insolvência empresarial.</span></li></ul>",
+                        "text_color": "#A9A9A4",
+                        "_css_classes": "dnr-frentes",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "25c877a",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-at__cap",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "3dcbace",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/sala-reuniao.webp",
+                          "id": "",
+                          "alt": "Mesa de reunião longa diante de janelas amplas",
+                          "source": "library"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "dnr-at__figura"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e6e232c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "3",
+                        "header_size": "div",
+                        "title_color": "#C9A24A",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(88px, 9vw, 164px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 0.8,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.05,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "de85bca",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Consultoria Empresarial",
+                        "header_size": "h3",
+                        "title_color": "#F1F1EE",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(38px, 4.4vw, 76px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.03,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0159875",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Para empresas que precisam de um jurídico completo sem mantê-lo internamente. A DNR assume os litígios e orienta as relações comerciais.</p>",
+                        "text_color": "#D2D2CD",
+                        "_css_classes": "dnr-at__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(18px, 1.3vw, 21px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "852b632",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<ul><li><strong>Terceirização de departamento jurídico</strong><span>Cobertura integral das demandas da pessoa jurídica, com profissionais dedicados a cada segmento.</span></li><li><strong>Assessoria jurídica empresarial</strong><span>Consultoria contínua e direcionamento comercial para relações mercantis mais seguras.</span></li></ul>",
+                        "text_color": "#A9A9A4",
+                        "_css_classes": "dnr-frentes",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1f1a4f7",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-at__demais"
+          },
+          "elements": [
+            {
+              "id": "e41b9d5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Também atuamos em",
+                "header_size": "h3",
+                "title_color": "#F1F1EE",
+                "_css_classes": "",
+                "typography_typography": "custom",
+                "typography_font_family": "Newsreader",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(26px, 2.4vw, 40px)",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "53602de",
+              "elType": "widget",
+              "widgetType": "toggle",
+              "isInner": false,
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "f176eb0",
+                    "tab_title": "Direito do Trabalho",
+                    "tab_content": "<p>Atuação voltada a reduzir contingências trabalhistas e a defender a empresa em reclamações.</p>"
+                  },
+                  {
+                    "_id": "dd803c6",
+                    "tab_title": "Direito Imobiliário",
+                    "tab_content": "<p>Condução de questões imobiliárias em busca da solução mais rápida e menos onerosa para o cliente.</p>"
+                  },
+                  {
+                    "_id": "0f7e2fe",
+                    "tab_title": "Arbitragem",
+                    "tab_content": "<p>Atuação em câmaras e tribunais arbitrais no Ceará. A equipe conta com um árbitro atuante no setor.</p>"
+                  },
+                  {
+                    "_id": "25adc05",
+                    "tab_title": "Direito Civil",
+                    "tab_content": "<p>Obrigações, contratos, família, direitos reais, sucessões, direitos autorais e responsabilidade civil.</p>"
+                  },
+                  {
+                    "_id": "e519fca",
+                    "tab_title": "Direito Penal",
+                    "tab_content": "<p>Defesa técnica dos interesses do cliente em matéria criminal.</p>"
+                  }
+                ],
+                "title_html_tag": "h4",
+                "selected_icon": {
+                  "value": "fas fa-plus",
+                  "library": "fa-solid"
+                },
+                "selected_active_icon": {
+                  "value": "fas fa-minus",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "border_width": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "title_color": "#F1F1EE",
+                "tab_active_color": "#C9A24A",
+                "icon_color": "#C9A24A",
+                "icon_active_color": "#C9A24A",
+                "content_color": "#A9A9A4",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Newsreader",
+                "title_typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(26px, 2.7vw, 44px)",
+                  "sizes": []
+                },
+                "title_typography_font_weight": "400",
+                "_css_classes": "dnr-areas"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55030e4",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-df",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE"
+      },
+      "elements": [
+        {
+          "id": "e2af64a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "O que sustenta a confiança",
+            "header_size": "h2",
+            "title_color": "#1B1B1C",
+            "_css_classes": "mv-linhas",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(38px, 5vw, 84px)",
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.02,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.025,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "fca10d9",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-df__lista"
+          },
+          "elements": [
+            {
+              "id": "5715086",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "f32538e",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Experiência acumulada",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ee660ca",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Mais de três décadas dedicadas ao atendimento de empresas e empresários.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "394aa02",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "5e64de7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Conhecimento técnico",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "fbd4928",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Formação em Direito, Contabilidade e Tributação reunida na mesma equipe.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "cf43e59",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "fa9301d",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Atendimento personalizado",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "2547e4b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Contato próximo, presencial ou por videoconferência, com privacidade.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "070a742",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "b296ad2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Visão empresarial",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f323f2b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Antes da solução jurídica, a compreensão do negócio e do que está em jogo.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "da46a8b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "40fe44c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Relações duradouras",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "cb76d2e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Muitos clientes permanecem com o escritório há décadas.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "5dabe78",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-df__item"
+              },
+              "elements": [
+                {
+                  "id": "f2b8514",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Alcance nacional",
+                    "header_size": "h3",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(38px, 6.6vw, 118px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1cace5f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Rede de correspondentes e parceiros em todo o território brasileiro.</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6af52ce",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-br",
+            "background_background": "classic",
+            "background_color": "#C9A24A"
+          },
+          "elements": [
+            {
+              "id": "ebea593",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-br__numero"
+              },
+              "elements": [
+                {
+                  "id": "b985f78",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "16",
+                    "header_size": "div",
+                    "title_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(112px, 15vw, 270px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.86,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.06,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1d4b166",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>das 27 unidades da Federação</p>",
+                    "text_color": "#1B1B1C",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "18px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "e46f410",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"dnr-ufs\" aria-hidden=\"true\"><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span class=\"on\"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>",
+                "_css_classes": "dnr-br__barras"
+              },
+              "elements": []
+            },
+            {
+              "id": "11afc6f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Atuação judicial nas cinco regiões do país, com atividades consultivas em outros dois estados. Dado do escritório, dezembro de 2026.</p>",
+                "text_color": "#1B1B1C",
+                "_css_classes": "dnr-br__nota",
+                "typography_typography": "custom",
+                "typography_font_family": "Schibsted Grotesk",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "16px",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03ff8aa",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-eq",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#DFDFDA",
+        "_element_id": "equipe"
+      },
+      "elements": [
+        {
+          "id": "d8d777d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-eq__topo"
+          },
+          "elements": [
+            {
+              "id": "e5a8781",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Quem assina o trabalho",
+                "header_size": "h2",
+                "title_color": "#1B1B1C",
+                "_css_classes": "mv-linhas",
+                "typography_typography": "custom",
+                "typography_font_family": "Newsreader",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "clamp(38px, 5vw, 84px)",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.02,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": -0.025,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "133b1e3",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Direito, contabilidade, auditoria e arbitragem na mesma mesa.</p>",
+                "text_color": "#1B1B1C",
+                "_css_classes": "",
+                "typography_typography": "custom",
+                "typography_font_family": "Schibsted Grotesk",
+                "typography_font_size": {
+                  "unit": "custom",
+                  "size": "17px",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "7136d23",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-eq__fila"
+          },
+          "elements": [
+            {
+              "id": "75eea5e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "78a435f",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-deusimar.webp",
+                      "id": "",
+                      "alt": "Retrato de Deusimar Nogueira Rocha",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "2ccd976",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "42b44cd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Deusimar Nogueira Rocha",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7eada00",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Direção</strong></p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e8891fb",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Árbitro, mediador e consultor empresarial.</p><p>Dedicou 18 anos à auditoria nacional da General Motors do Brasil. Hoje se dedica à intermediação de grandes transações.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "99cc456",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa ativa"
+              },
+              "elements": [
+                {
+                  "id": "f659a2a",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-deusimar-filho.webp",
+                      "id": "",
+                      "alt": "Retrato de Deusimar Nogueira Rocha Filho",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b78e3b1",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "32e6a65",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Deusimar Nogueira Rocha Filho",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5ac3371",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Representante jurídico</strong> OAB/CE 19.308</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "9d2c30a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Atua na defesa de empresas em âmbito administrativo e judicial desde 2007. É autor de diversos artigos e pareceres.</p><p>Bacharel em Ciências Contábeis pela Universidade Federal do Ceará, com MBA em Direito Tributário e LLM em Direito Empresarial pela FGV-RIO. Pós-graduado em Processo Civil pelo Centro Universitário 7 de Setembro.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d148484",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "198f583",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-glauciene.webp",
+                      "id": "",
+                      "alt": "Retrato de Glauciene de Sousa Julião Rocha",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "aeb58ce",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "14a6a23",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Glauciene de Sousa Julião Rocha",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "dd57233",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Advogada</strong> OAB/CE 36.144</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3a2f6cb",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Especialista em Direito Tributário pela Damásio Educacional (São Paulo).</p><p>Advoga em contencioso e consultoria desde 2017.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dfc0e6c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "eb5002a",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-willian.webp",
+                      "id": "",
+                      "alt": "Retrato de Willian de Melo Rebouças",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "563476a",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "d681400",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Willian de Melo Rebouças",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b9ece09",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Advogado</strong> OAB/CE 48.096</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "dcefa13",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Atua em Direito Criminal, de Família e do Consumidor.</p><p>Membro efetivo da Comissão de Defesa do Consumidor e da Comissão de Direito Penitenciário da OAB/CE.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "8e51ba5",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-eq__pessoa"
+              },
+              "elements": [
+                {
+                  "id": "d56997a",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/equipe-victor.webp",
+                      "id": "",
+                      "alt": "Retrato de Victor Emanuel de Melo Targino",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-eq__retrato"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ec9a1c1",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-eq__bio"
+                  },
+                  "elements": [
+                    {
+                      "id": "0f26adc",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Victor Emanuel de Melo Targino",
+                        "header_size": "h3",
+                        "title_color": "#1B1B1C",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(27px, 2.4vw, 42px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.06,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "defabd7",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Advogado</strong></p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b0142f1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Formação em Direito pela Universidade de Fortaleza (Unifor).</p><p>Foi assessor jurídico no 5º Ofício Cível e no 2º Ofício Criminal da Defensoria Pública da União.</p>",
+                        "text_color": "#1B1B1C",
+                        "_css_classes": "dnr-eq__texto",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "16px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.5,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2a002d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-cd",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#F1F1EE",
+        "_element_id": "caderno"
+      },
+      "elements": [
+        {
+          "id": "d2b3b2c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Caderno DNR",
+            "header_size": "h2",
+            "title_color": "#1B1B1C",
+            "_css_classes": "mv-linhas",
+            "typography_typography": "custom",
+            "typography_font_family": "Newsreader",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "clamp(56px, 15.4vw, 300px)",
+              "sizes": []
+            },
+            "typography_font_weight": "300",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 0.9,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "em",
+              "size": -0.055,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "834708f",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>Tributos, empresas e legislação, explicados para quem administra.</p>",
+            "text_color": "#1B1B1C",
+            "_css_classes": "dnr-cd__faixa",
+            "typography_typography": "custom",
+            "typography_font_family": "Schibsted Grotesk",
+            "typography_font_size": {
+              "unit": "custom",
+              "size": "16px",
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.6,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "c456b9b",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-cd__capa"
+          },
+          "elements": [
+            {
+              "id": "a07b489",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__manchete",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "7973e53",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/torres-convergem.webp",
+                      "id": "",
+                      "alt": "Torres comerciais vistas do chão, convergindo para o céu",
+                      "source": "library"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "dnr-cd__foto mv-mascara"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "45f67fc",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Direito Tributário</strong> 19 de novembro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "77eda60",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "2027 não é apenas mais um ano fiscal",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/reforma-tributaria-2027/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(40px, 5.6vw, 100px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.98,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.035,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f8885be",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>CBS, nova etapa do IBS e Imposto Seletivo entram em cena a partir de janeiro. O efeito vai além do tributo: alcança custos, preços e contratos.</p>",
+                    "text_color": "#5E5E5B",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "f3c6ace",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__coluna"
+              },
+              "elements": [
+                {
+                  "id": "ee423e5",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-cd__nota",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "a3dbcd1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Legislação e atualizações</strong> 21 de dezembro de 2026</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "dnr-meta",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "14px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4c6a9a4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "A escala 5x2 já começou. O fim de ano também.",
+                        "header_size": "h3",
+                        "link": {
+                          "url": "/escala-5x2-fim-de-ano/",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "title_color": "#1B1B1C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(26px, 2.1vw, 38px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.08,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "44e2cef",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>A mudança na jornada chega no período de maior movimento do comércio, da hotelaria e da logística. O que a empresa precisa revisar.</p>",
+                        "text_color": "#5E5E5B",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "f6e71c8",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-cd__nota",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "4ffd1c1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>O escritório</strong> 3 de dezembro de 2026</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "dnr-meta",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "14px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "8b0acc0",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Presença judicial em 16 das 27 unidades da Federação",
+                        "header_size": "h3",
+                        "link": {
+                          "url": "/atuacao-em-todas-as-regioes/",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "title_color": "#1B1B1C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(26px, 2.1vw, 38px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.08,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c06b157",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>A atuação da DNR alcança as cinco regiões do país, com atividades consultivas em outros dois estados.</p>",
+                        "text_color": "#5E5E5B",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "4a74ac7",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "custom",
+                      "top": "0px",
+                      "right": "0px",
+                      "bottom": "0px",
+                      "left": "0px",
+                      "isLinked": false
+                    },
+                    "css_classes": "dnr-cd__nota",
+                    "html_tag": "article"
+                  },
+                  "elements": [
+                    {
+                      "id": "944cab3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Legislação e atualizações</strong> 6 de novembro de 2026</p>",
+                        "text_color": "#86651F",
+                        "_css_classes": "dnr-meta",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "14px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4398f1d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "O MEI vai poder crescer mais",
+                        "header_size": "h3",
+                        "link": {
+                          "url": "/mei-novos-limites/",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "title_color": "#1B1B1C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Newsreader",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "clamp(26px, 2.1vw, 38px)",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.08,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": -0.02,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "cbc6537",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Limite de faturamento maior e até dois funcionários a partir de 2027. As novas regras pedem mais planejamento.</p>",
+                        "text_color": "#5E5E5B",
+                        "_css_classes": "",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Schibsted Grotesk",
+                        "typography_font_size": {
+                          "unit": "custom",
+                          "size": "17px",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5a931c5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-cd__pe"
+          },
+          "elements": [
+            {
+              "id": "33325b2",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image": {
+                  "url": "https://dnrconsultoria.com.br/wp-content/plugins/dnr-elementor/img/escritorio-vazio.webp",
+                  "id": "",
+                  "alt": "Escritório amplo e quase vazio, na penumbra",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_css_classes": "dnr-cd__foto-pe mv-mascara"
+              },
+              "elements": []
+            },
+            {
+              "id": "be2bdb2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__curta",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "3f201c5",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Direito Empresarial</strong> 27 de outubro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "4771a22",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Nem todo problema empresarial faz barulho quando começa",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/encerrar-uma-etapa/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.1vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.08,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "1a1db49",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__curta",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "42c3dc2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Direito Tributário</strong> 14 de outubro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3e5566c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "O perfil de quem compra pode mudar a conta do seu imposto",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/quem-compra-da-sua-empresa/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.1vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.08,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0c93bac",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-cd__curta",
+                "html_tag": "article"
+              },
+              "elements": [
+                {
+                  "id": "f6b83d9",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><strong>Legislação e atualizações</strong> 5 de outubro de 2026</p>",
+                    "text_color": "#86651F",
+                    "_css_classes": "dnr-meta",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "14px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "722a2e4",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "A CLT passou a exigir mais do que uma campanha de outubro",
+                    "header_size": "h3",
+                    "link": {
+                      "url": "/exames-preventivos-clt/",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "title_color": "#1B1B1C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.1vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.08,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.02,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ede00d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "custom",
+          "top": "clamp(96px, 13vw, 208px)",
+          "right": "clamp(20px, 4.2vw, 72px)",
+          "bottom": "clamp(96px, 13vw, 208px)",
+          "left": "clamp(20px, 4.2vw, 72px)",
+          "isLinked": false
+        },
+        "css_classes": "dnr-ct",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#2A1A12",
+        "_element_id": "contato"
+      },
+      "elements": [
+        {
+          "id": "12f910a",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "custom",
+              "top": "0px",
+              "right": "0px",
+              "bottom": "0px",
+              "left": "0px",
+              "isLinked": false
+            },
+            "css_classes": "dnr-ct__grade"
+          },
+          "elements": [
+            {
+              "id": "621f59f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "column": "28",
+                  "row": "28",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "custom",
+                  "top": "0px",
+                  "right": "0px",
+                  "bottom": "0px",
+                  "left": "0px",
+                  "isLinked": false
+                },
+                "css_classes": "dnr-ct__lado"
+              },
+              "elements": [
+                {
+                  "id": "bc2bafe",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Vamos conversar antes da decisão.",
+                    "header_size": "h2",
+                    "title_color": "#F1F1EE",
+                    "_css_classes": "mv-linhas",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(48px, 7.4vw, 132px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "300",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 0.95,
+                      "sizes": []
+                    },
+                    "typography_letter_spacing": {
+                      "unit": "em",
+                      "size": -0.04,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "16a075d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p><a href=\"tel:+558532577977\">(85) 3257.7977</a></p><p><a href=\"https://wa.me/5585996044722?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20DNR%20Sociedade%20de%20Advogados.\" target=\"_blank\" rel=\"noopener\">WhatsApp (85) 99604.4722</a></p>",
+                    "text_color": "#F1F1EE",
+                    "_css_classes": "dnr-ct__canais",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Newsreader",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "clamp(26px, 2.3vw, 38px)",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.3,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b45d669",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Office Plaza Business Center<br>Rua Vicente Linhares, 500, Aldeota<br>Fortaleza/CE, CEP 60135-270</p>",
+                    "text_color": "#F1F1EE",
+                    "_css_classes": "",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9484601",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Abrir no Google Maps",
+                    "link": {
+                      "url": "https://www.google.com/maps/search/?api=1&query=Office%20Plaza%20Business%20Center%2C%20Rua%20Vicente%20Linhares%2C%20500%2C%20Aldeota%2C%20Fortaleza%20-%20CE",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "button_text_color": "#F1F1EE",
+                    "background_color": "#00000000",
+                    "_css_classes": "dnr-elo",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Schibsted Grotesk",
+                    "typography_font_size": {
+                      "unit": "custom",
+                      "size": "17px",
+                      "sizes": []
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "4f1f242",
+              "elType": "widget",
+              "widgetType": "form",
+              "isInner": false,
+              "settings": {
+                "form_name": "Contato DNR",
+                "form_fields": [
+                  {
+                    "_id": "c274c7a",
+                    "custom_id": "nome",
+                    "field_type": "text",
+                    "field_label": "Nome",
+                    "required": "true",
+                    "width": "100"
+                  },
+                  {
+                    "_id": "55a200c",
+                    "custom_id": "contato",
+                    "field_type": "text",
+                    "field_label": "E-mail ou telefone",
+                    "required": "true",
+                    "width": "100"
+                  },
+                  {
+                    "_id": "524f7d1",
+                    "custom_id": "mensagem",
+                    "field_type": "textarea",
+                    "field_label": "Como podemos ajudar?",
+                    "required": "true",
+                    "rows": 4,
+                    "width": "100"
+                  }
+                ],
+                "show_labels": "true",
+                "mark_required": "",
+                "button_text": "Enviar mensagem",
+                "button_width": "100",
+                "submit_actions": [
+                  "email"
+                ],
+                "email_subject": "Contato pelo site",
+                "email_content": "[all-fields]",
+                "custom_messages": "yes",
+                "success_message": "Mensagem enviada. O escritório responderá pelo contato informado.",
+                "error_message": "Não foi possível enviar agora. Tente pelo telefone ou WhatsApp.",
+                "required_field_message": "Preencha este campo.",
+                "label_color": "#F1F1EE",
+                "field_text_color": "#F1F1EE",
+                "field_background_color": "#00000000",
+                "button_background_color": "#C9A24A",
+                "button_text_color": "#1B1B1C",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "_css_classes": "dnr-form"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes",
+    "template": "elementor_header_footer"
+  },
+  "version": "0.4",
+  "title": "DNR | página inicial completa",
+  "type": "page"
+}
